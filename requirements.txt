@@ -1,0 +1,6 @@
+streamlit
+psutil
+pandas
+plotly
+fastapi
+uvicorn
